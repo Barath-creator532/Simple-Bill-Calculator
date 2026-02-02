@@ -1,0 +1,7 @@
+Simple Bill Calculator using Operators and Input & Output
+
+The Simple Bill Calculator is a basic Python program designed to simulate a real-life billing system used in shops and supermarkets. This project allows the user to enter the price of an item, the quantity purchased, the applicable tax percentage, and the discount percentage. Using these inputs, the program calculates the subtotal, tax amount, discount amount, and the final bill amount.
+
+The main purpose of this project is to help beginners understand how input and output operations work in Python and how arithmetic operators can be used to perform calculations. It also introduces the concept of breaking a problem into smaller steps, such as calculating subtotal, tax, and discount separately, which improves logical thinking and programming skills.
+
+This project is simple, user-friendly, and practical, making it suitable for students who are learning Python basics. It demonstrates how Python can be used to solve real-world problems efficiently using basic programming concepts.
